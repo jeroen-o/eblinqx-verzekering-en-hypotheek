@@ -17,3 +17,11 @@ Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
 - Eén H1 per pagina, unieke titels, meta-descriptions, geldige JSON-LD
 - Root-relatieve paden/fonts gerepareerd voor GitHub Pages
 - Afbeeldingen lossless geoptimaliseerd, video 50 MB → 4 MB
+
+## SEO/GEO-verbeteringen
+- `llms.txt` handmatig samengesteld: 66 kernpagina's met omschrijving, merkcontext en "prijzen op aanvraag" (URL's wijzen naar het live domein, zodat het bestand 1-op-1 naar de live root kan)
+- Organization-schema uitgebreid met `sameAs` (LinkedIn) en `parentOrganization` (Blinqx)
+- `SoftwareApplication`-schema op 23 product- en modulepagina's
+- Standaard deelafbeelding (`assets/og-default.jpg`, 1200×630) op 193 pagina's zonder og:image; `twitter:image` op alle pagina's
+- Meta-descriptions gecorrigeerd (eBlinqx, Financiële Planner, Automatisch Actief Klantbeheer)
+- Claim "voldoe je automatisch aan de Wft-zorgplicht" afgezwakt naar "ondersteunt dit je bij de Wft-zorgplicht"
