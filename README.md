@@ -19,7 +19,7 @@ Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
 - Afbeeldingen lossless geoptimaliseerd, video 50 MB → 4 MB
 
 ## SEO/GEO-verbeteringen
-- `llms.txt` handmatig samengesteld: 66 kernpagina's met omschrijving, merkcontext en "prijzen op aanvraag" (URL's wijzen naar het live domein, zodat het bestand 1-op-1 naar de live root kan)
+- `llms.txt` handmatig samengesteld: 67 kernpagina's met omschrijving, merkcontext en prijsinformatie (licenties op aanvraag, AI-credits via tarievenpagina) (URL's wijzen naar het live domein, zodat het bestand 1-op-1 naar de live root kan)
 - Organization-schema uitgebreid met `sameAs` (LinkedIn) en `parentOrganization` (Blinqx)
 - `SoftwareApplication`-schema op 23 product- en modulepagina's
 - Standaard deelafbeelding (`assets/og-default.jpg`, 1200×630) op 193 pagina's zonder og:image; `twitter:image` op alle pagina's

@@ -4,7 +4,8 @@
 
 Belangrijke feiten:
 - Doelgroep: financieel adviseurs en volmachtkantoren in Nederland (zakelijke markt, geen consumenten).
-- Prijzen: op aanvraag. Er worden geen standaardtarieven gepubliceerd; een offerte volgt na een demo-aanvraag via https://verzekeringhypotheek.blinqx.tech/demo-aanvraag.
+- Prijzen eBlinqx-licenties en modules: op aanvraag, via een demo-aanvraag op https://verzekeringhypotheek.blinqx.tech/demo-aanvraag.
+- Prijzen AI-functies (Blinqx Credits): gepubliceerd op https://verzekeringhypotheek.blinqx.tech/blinqx-ai-pricing.
 - Taal: Nederlands.
 - LinkedIn: https://www.linkedin.com/showcase/blinqx-verzekering-hypotheek/
 
@@ -35,6 +36,7 @@ Belangrijke feiten:
 - [Signalen](https://verzekeringhypotheek.blinqx.tech/oplossingen/signalen): Zie direct hoeveel kansen jouw portefeuille biedt met Signalen, van verduurzamen tot besparen op ORV. Ontdek deze oplossing direct.
 - [Slimme Formulieren](https://verzekeringhypotheek.blinqx.tech/oplossingen/slimme-formulieren): Digitaliseer en verstuur elk formulier met een eenvoudige toolbox met slimme formulieren. Ontdek direct deze oplossing.
 - [AI](https://verzekeringhypotheek.blinqx.tech/ai): Ontdek de AI oplossing binnen ons eBlinqx platform en blijf voorop lopen met jouw praktijk. eBlinqx loopt vooruit met AI oplossingen.
+- [Blinqx AI pricing](https://verzekeringhypotheek.blinqx.tech/blinqx-ai-pricing): Blinqx Credits: zo zet je de AI-functies in eBlinqx in en reken je ze af, met tarieven per bundel en veelgestelde vragen.
 - [Integraties](https://verzekeringhypotheek.blinqx.tech/integraties): Onze software is verbonden met veel andere software. Op deze pagina ontdek je de integraties van ons softwareplatform: eBlinqx.
 
 ## Voor wie
