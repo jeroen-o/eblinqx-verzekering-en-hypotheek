@@ -9,3 +9,46 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 /* links in formulierteksten: contrast 2,54:1 -> 5,6:1 */
 .hs-richtext a,.hs-form a{color:#2c6a80!important}
+/* Gerelateerd-blok kennisbank */
+.gerelateerd{margin:40px 0 32px;padding:24px 28px;background:#f4f7f9;border-left:6px solid #ffcd00}
+.gerelateerd h2{margin:0 0 12px!important;padding:0!important;font-size:22px!important}
+.gerelateerd ul{margin:0!important;padding:0!important;list-style:none!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 24px}
+.gerelateerd li{margin:0!important;padding:0!important}.gerelateerd li::before{display:none!important}
+.gerelateerd a{display:inline-block;padding:6px 0;color:#111!important;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+/* Link naar vergelijking */
+.vgl-band{background:#ffcd00;text-align:center;padding:22px 16px}
+.vgl-band a{color:#111!important;font-weight:700;font-size:18px;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:6px 0}
+/* Vergelijkingspagina */
+.vgl{max-width:1180px;margin:0 auto;padding:40px max(5vw,16px) 64px;color:#111;font-size:17px;line-height:1.6}
+.vgl h1{font-size:clamp(34px,4.5vw,52px);line-height:1.08;margin:8px 0 14px;padding:0;font-family:'Metropolis Bold','Metropolis',Helvetica,Arial,sans-serif}
+.vgl h2{font-size:clamp(24px,2.6vw,30px);margin:44px 0 16px;padding:0;font-family:'Metropolis Bold','Metropolis',Helvetica,Arial,sans-serif}
+.vgl-bc{font-size:14px}.vgl-bc a{color:#111;text-decoration:underline;display:inline-block;padding:4px 0}
+.vgl-lede{font-size:19px;max-width:44em}
+.vgl-keuze{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.vgl-keuze li{background:#ffcd00;padding:16px 18px;margin:0}.vgl-keuze li::before{display:none}
+.vgl-keuze b{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.vgl-keuze a{color:#111;font-weight:800;font-size:18px;text-decoration:underline;text-underline-offset:3px}
+.vgl-scroll{overflow-x:auto}
+.vgl-tab{border-collapse:collapse;width:100%;font-size:15px;border:0}
+.vgl-tab caption{position:absolute;left:-9999px}
+.vgl-tab th,.vgl-tab td{text-align:left;vertical-align:top;padding:14px 12px;border:0;border-bottom:1px solid #d5dbe3}
+.vgl-tab thead th{background:#111;color:#fff;font-size:14px}
+.vgl-tab tbody th a{color:#111;font-weight:800;white-space:nowrap}
+.vgl-tab tbody tr:nth-child(even){background:#f4f7f9}
+.vgl-note{font-size:15px;color:#3d434a;margin-top:12px}.vgl-note a{color:#111;text-decoration:underline}
+.vgl-add{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px 28px}
+.vgl-add li{margin:0;padding:8px 0;border-bottom:1px solid #d5dbe3}.vgl-add li::before{display:none}
+.vgl-add a{color:#111;font-weight:700;display:block}.vgl-add span{font-size:15px;color:#3d434a}
+.vgl-faq details{border-bottom:1px solid #d5dbe3;padding:4px 0}
+.vgl-faq summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:24px}
+.vgl-faq p{margin:0 0 14px;max-width:46em}
+.vgl-cta{margin-top:40px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.vgl-cta a{background:#111;color:#fff!important;padding:14px 26px;font-weight:700;text-decoration:none}
+.vgl-cta span{font-size:14px;color:#3d434a}
+@media(max-width:700px){.vgl-tab thead{display:none}.vgl-tab tr{display:block;padding:10px 0;border-bottom:2px solid #111}.vgl-tab th,.vgl-tab td{display:block;border:0;padding:4px 0}.vgl-tab td::before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:#3d434a}.vgl-tab tbody tr:nth-child(even){background:none}}
+/* WCAG 2.5.8: klikdoelen minimaal 24x24 px op mobiel/tablet */
+@media (max-width:980px){
+.et_pb_menu a,.wtfy-breadcrumbs a,.et_pb_text_inner a,.more-link,.entry-title a,.gutentoc-toc__list a,.vgl-tab a,.vgl-bc a,footer a,.et_pb_module li a,.et_pb_text li>a:only-child{display:inline-block;min-height:24px;padding-top:3px!important;padding-bottom:3px!important;box-sizing:border-box}
+.et_pb_social_media_follow a,.et_pb_social_icon a{min-width:24px;min-height:24px}
+}
+@media (max-width:980px){.hs-form input[type=checkbox],.hs-form input[type=radio]{width:24px!important;height:24px!important}}

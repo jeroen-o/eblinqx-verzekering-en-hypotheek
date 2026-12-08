@@ -4,13 +4,16 @@
 
 Belangrijke feiten:
 - Doelgroep: financieel adviseurs en volmachtkantoren in Nederland (zakelijke markt, geen consumenten).
-- Prijzen eBlinqx-licenties en modules: op aanvraag, via een demo-aanvraag op https://verzekeringhypotheek.blinqx.tech/demo-aanvraag.
+- Prijsmodel eBlinqx: vast tarief per maand voor licenties en gebruikers; de hoogte is op aanvraag, via een demo-aanvraag op https://verzekeringhypotheek.blinqx.tech/demo-aanvraag.
 - Prijzen AI-functies (Blinqx Credits): gepubliceerd op https://verzekeringhypotheek.blinqx.tech/blinqx-ai-pricing.
 - Taal: Nederlands.
+- Correspondentieadres: Harderwijkweg 5b, 2803 PW Gouda. Vestigingen: Gouda, Bergen op Zoom, Amsterdam, Amersfoort.
+- Contact: relatie-vh@blinqx.tech, 085 018 00 69.
 - LinkedIn: https://www.linkedin.com/showcase/blinqx-verzekering-hypotheek/
 
 ## Platform eBlinqx
 - [eBlinqx](https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx): Software voor verzekeringsadviseurs en hypotheekadviseurs. Webbased software met geïntegreerde AI-technologie.
+- [eBlinqx-pakketten vergelijken](https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx/vergelijken): Vergelijk eBlinqx V&H Compleet, Hypotheek, Verzekering, Volmacht en CRM op doelgroep, processen en functies. Prijs op aanvraag.
 - [eBlinqx V&H Compleet](https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx/compleet): eBlinqx Compleet zorgt voor optimale klantbinding bij Verzekering & Hypotheek advies, in elke fase van het proces.
 - [eBlinqx CRM](https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx/crm): Met eBlinqx CRM optimaliseer je klantprocessen & data en kun je dankzij workflows en reminders sneller en slimmer werken.
 - [eBlinqx Hypotheek](https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx/hypotheek): eBlinqx Hypotheek: Dé oplossing voor adviseurs gefocust op hypotheek. Geschikt voor alle type adviseurs, van eenmanszaak tot advieskantoren.
@@ -50,25 +53,25 @@ Belangrijke feiten:
 - [Volmacht: software voor volmachtkantoren](https://verzekeringhypotheek.blinqx.tech/voorwie/volmacht): Profiteer van nieuwe mogelijkheden en versterk je positie als volmachtkantoor. Ontdek de mogelijkheden van onze software.
 
 ## Kennisbank
-- [Actief klantbeheer](https://verzekeringhypotheek.blinqx.tech/kennisbank/actief-klantbeheer): Actief klantbeheer betekent dat je als adviseur periodiek en proactief contact houdt met bestaande klanten.
-- [De impact van een goed beheerde assurantieportefeuille op uw toekomst](https://verzekeringhypotheek.blinqx.tech/kennisbank/assurantieportefeuille): Ontdek hoe een goed beheerde assurantieportefeuille uw financiële toekomst beïnvloedt. Lees verder voor waardevolle inzichten en praktische tips.
-- [Wat je moet weten over co assurantie in de verzekeringswereld](https://verzekeringhypotheek.blinqx.tech/kennisbank/coassurantie): Ontdek de basis van coassurantie in de verzekeringswereld. Leer hoe het werkt en wat het voor jouw verzekering betekent. Lees het artikel nu!
-- [Verbeter de datakwaliteit: 5 essentiële stappen voor jouw organisatie](https://verzekeringhypotheek.blinqx.tech/kennisbank/datakwaliteit): Verbeter de datakwaliteit in jouw organisatie met deze 5 essentiële stappen. Ontdek praktische tips en vergroot de effectiviteit van je data. Lees verder!
-- [Dienstverleningsdocument](https://verzekeringhypotheek.blinqx.tech/kennisbank/dienstverleningsdocument): Een dienstverleningsdocument was het document waarin een financieel dienstverlener vóór het advies uitlegde wat hij doet, hoe onafhankelijk hij is en wat het kost.
-- [Optimaliseer je financiën met de beste financiële planning software](https://verzekeringhypotheek.blinqx.tech/kennisbank/financiele-planning): Ontdek hoe je jouw financiën efficiënt kunt beheren met de beste financiële planning software. Lees ons artikel en optimaliseer je financiële strategie!
-- [Huisvolmacht](https://verzekeringhypotheek.blinqx.tech/kennisbank/huisvolmacht): Een huisvolmacht is een volmacht die een advieskantoor alleen voor de eigen klanten gebruikt. Lees hier meer over een huisvolmacht.
-- [De beste vergelijking hypotheeksoftware voor financieel advieskantoren](https://verzekeringhypotheek.blinqx.tech/kennisbank/hypotheeksoftware-vergelijken): Ontdek de top hypotheeksoftware voor financieel advieskantoren. Vergelijk functies, prijzen en meer om de beste keuze te maken. Lees nu het artikel!
-- [Premievergelijk software](https://verzekeringhypotheek.blinqx.tech/kennisbank/premievergelijk-software): Premievergelijking is het naast elkaar zetten van de premies en de voorwaarden van meerdere verzekeraars voor hetzelfde risico.
-- [De waardevolle rol van serviceproviders in de moderne markt](https://verzekeringhypotheek.blinqx.tech/kennisbank/serviceprovider): Ontdek hoe serviceproviders de moderne markt vormgeven en waarde toevoegen. Lees verder om te begrijpen waarom ze onmisbaar zijn voor succes.
-- [Volmacht](https://verzekeringhypotheek.blinqx.tech/kennisbank/volmacht): Een volmacht is de bevoegdheid die een verzekeraar afgeeft aan een gevolmachtigd agent om namens die verzekeraar verzekeringen te sluiten en te beheren.
-- [De rol van de ai financieel adviseur in de toekomst van beleggen](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-betekent-ai-voor-financieel-advies): Ontdek hoe AI financieel adviseurs de toekomst van beleggen vormgeven. Leer meer over hun voordelen en uitdagingen in ons laatste artikel. Lees snel verder!
-- [Essentiële tips voor het uitvoeren van het wwft cliëntenonderzoek](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-de-wwft): Ontdek essentiële tips voor effectief cliëntenonderzoek volgens de WWFT. Verbeter uw compliance en lees ons artikel voor praktische inzichten.
+- [Wat is actief klantbeheer?](https://verzekeringhypotheek.blinqx.tech/kennisbank/actief-klantbeheer): Actief klantbeheer betekent dat je als adviseur periodiek en proactief contact houdt met bestaande klanten.
+- [Wat is een assurantieportefeuille?](https://verzekeringhypotheek.blinqx.tech/kennisbank/assurantieportefeuille): Ontdek hoe een goed beheerde assurantieportefeuille uw financiële toekomst beïnvloedt. Lees verder voor waardevolle inzichten en praktische tips.
+- [Wat is coassurantie?](https://verzekeringhypotheek.blinqx.tech/kennisbank/coassurantie): Ontdek de basis van coassurantie in de verzekeringswereld. Leer hoe het werkt en wat het voor jouw verzekering betekent. Lees het artikel nu!
+- [Wat is datakwaliteit?](https://verzekeringhypotheek.blinqx.tech/kennisbank/datakwaliteit): Verbeter de datakwaliteit in jouw organisatie met deze 5 essentiële stappen. Ontdek praktische tips en vergroot de effectiviteit van je data. Lees verder!
+- [Wat is een dienstverleningsdocument?](https://verzekeringhypotheek.blinqx.tech/kennisbank/dienstverleningsdocument): Een dienstverleningsdocument was het document waarin een financieel dienstverlener vóór het advies uitlegde wat hij doet, hoe onafhankelijk hij is en wat het kost.
+- [Wat is financiële planning?](https://verzekeringhypotheek.blinqx.tech/kennisbank/financiele-planning): Ontdek hoe je jouw financiën efficiënt kunt beheren met de beste financiële planning software. Lees ons artikel en optimaliseer je financiële strategie!
+- [Wat is een huisvolmacht?](https://verzekeringhypotheek.blinqx.tech/kennisbank/huisvolmacht): Een huisvolmacht is een volmacht die een advieskantoor alleen voor de eigen klanten gebruikt. Lees hier meer over een huisvolmacht.
+- [Hypotheeksoftware vergelijken 2026: 8 pakketten op een rij](https://verzekeringhypotheek.blinqx.tech/kennisbank/hypotheeksoftware-vergelijken): Ontdek de top hypotheeksoftware voor financieel advieskantoren. Vergelijk functies, prijzen en meer om de beste keuze te maken. Lees nu het artikel!
+- [Wat is premievergelijking software?](https://verzekeringhypotheek.blinqx.tech/kennisbank/premievergelijk-software): Premievergelijking is het naast elkaar zetten van de premies en de voorwaarden van meerdere verzekeraars voor hetzelfde risico.
+- [Wat is een serviceprovider in verzekeringen en hypotheken?](https://verzekeringhypotheek.blinqx.tech/kennisbank/serviceprovider): Ontdek hoe serviceproviders de moderne markt vormgeven en waarde toevoegen. Lees verder om te begrijpen waarom ze onmisbaar zijn voor succes.
+- [Wat is een volmacht in verzekeringen?](https://verzekeringhypotheek.blinqx.tech/kennisbank/volmacht): Een volmacht is de bevoegdheid die een verzekeraar afgeeft aan een gevolmachtigd agent om namens die verzekeraar verzekeringen te sluiten en te beheren.
+- [Wat betekent AI voor financieel advies?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-betekent-ai-voor-financieel-advies): Ontdek hoe AI financieel adviseurs de toekomst van beleggen vormgeven. Leer meer over hun voordelen en uitdagingen in ons laatste artikel. Lees snel verder!
+- [Wat is de Wwft?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-de-wwft): Ontdek essentiële tips voor effectief cliëntenonderzoek volgens de WWFT. Verbeter uw compliance en lees ons artikel voor praktische inzichten.
 - [Wat is HDN?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-hdn): HDN staat voor Hypotheken Data Netwerk. Wie een hypotheek aanvraagt, merkt van HDN niets. In de software van de adviseur gebeurt dit:
 - [Wat is ketenintegratie?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-ketenintegratie): Ketenintegratie is het digitaal verbinden van de opeenvolgende schakels in de financiële keten, zodat gegevens één keer worden vastgelegd en worden hergebruikt.
-- [Naverrekening bij een verzekering](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-naverrekening-bij-een-verzekering): Naverrekening is het herberekenen van de premie na afloop van het verzekeringsjaar, op basis van de werkelijke cijfers van de klant.
-- [Wat te doen bij een prolongatie verzekering: tips en informatie](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-prolongatie-bij-een-verzekering): Ontdek handige tips en belangrijke informatie over wat te doen bij een prolongatie verzekering. Lees het artikel voor duidelijke richtlijnen!
-- [Alles wat je moet weten over sivi afs voor financiële professionals](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-sivi-afs): Ontdek de essentiële informatie over SIVI AFS voor financiële professionals. Leer hoe het je carrière kan versterken. Lees het artikel nu!
-- [Essentiële informatie over de wft vergunning voor financiële diensten](https://verzekeringhypotheek.blinqx.tech/kennisbank/wft-vergunning): Ontdek essentiële informatie over de Wft vergunning voor financiële diensten. Leer wat je moet weten en zorg dat je goed voorbereid bent. Lees het artikel!
+- [Wat is naverrekening bij een verzekering?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-naverrekening-bij-een-verzekering): Naverrekening is het herberekenen van de premie na afloop van het verzekeringsjaar, op basis van de werkelijke cijfers van de klant.
+- [Wat is prolongatie bij een verzekering?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-prolongatie-bij-een-verzekering): Ontdek handige tips en belangrijke informatie over wat te doen bij een prolongatie verzekering. Lees het artikel voor duidelijke richtlijnen!
+- [Wat is SIVI AFS?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wat-is-sivi-afs): Ontdek de essentiële informatie over SIVI AFS voor financiële professionals. Leer hoe het je carrière kan versterken. Lees het artikel nu!
+- [Wat is een Wft-vergunning?](https://verzekeringhypotheek.blinqx.tech/kennisbank/wft-vergunning): Ontdek essentiële informatie over de Wft vergunning voor financiële diensten. Leer wat je moet weten en zorg dat je goed voorbereid bent. Lees het artikel!
 
 ## Klantverhalen
 - [Referenties](https://verzekeringhypotheek.blinqx.tech/referenties): Klantverhalen van advieskantoren die met eBlinqx werken.

@@ -25,3 +25,12 @@ Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
 - Standaard deelafbeelding (`assets/og-default.jpg`, 1200×630) op 193 pagina's zonder og:image; `twitter:image` op alle pagina's
 - Meta-descriptions gecorrigeerd (eBlinqx, Financiële Planner, Automatisch Actief Klantbeheer)
 - Claim "voldoe je automatisch aan de Wft-zorgplicht" afgezwakt naar "ondersteunt dit je bij de Wft-zorgplicht"
+
+## Verdieping SEO/GEO en content
+- Organization-schema: adres, contactpunten (support, sales, finance, marketing) en vier vestigingen
+- Kennisbank: 19 feitelijke titels ("Wat is …? | Blinqx Kennisbank"), 16 FAQ-items herschreven tot echte vragen, lange FAQ-antwoorden in schema ingekort (max. ca. 65 woorden), 11 contextuele interne links en een gerelateerd-blok per artikel
+- Nieuwe pagina `oplossingen/eblinqx/vergelijken.html`: vijf eBlinqx-pakketten naast elkaar (op basis van de productpagina's), met ItemList- en FAQ-schema; gelinkt vanaf alle pakketpagina's
+- Contentfouten hersteld op eBlinqx Verzekering en Volmacht (verkeerde productnaam, typfout), releasenotes-typfouten
+- Compliance: "Voldoe zonder gedoe aan wettelijke eisen" afgezwakt
+- WCAG 2.5.8: klikdoelen op mobiel minimaal 24×24 px
+- `sitemap.xml` (309 URL's, inclusief AI-tarievenpagina en vergelijkingspagina) en `llms.txt` met prijsmodel, adres en contact
