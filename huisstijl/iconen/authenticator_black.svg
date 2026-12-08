@@ -1,0 +1,18 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M22 7.5H7.5V22H12.5V12.5H22V7.5Z" fill="black"/>
+<path d="M22 72.5H7.5V58H12.5V67.5H22V72.5Z" fill="black"/>
+<path d="M72.5 7.5H58V12.5H67.5V22H72.5V7.5Z" fill="black"/>
+<path d="M58 72.5H72.5V58H67.5V67.5H58V72.5Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 16V38H38V16H16ZM33 21H21V33H33V21Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 64V42H38V64H16ZM21 47H33V59H21V47Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M42 16V38H64V16H42ZM59 21H47V33H59V21Z" fill="black"/>
+<path d="M47 42H42V47H47V42Z" fill="black"/>
+<path d="M42 59H47V64H42V59Z" fill="black"/>
+<path d="M47 50.5H42V55.5H47V50.5Z" fill="black"/>
+<path d="M50.5 42H55.5V47H50.5V42Z" fill="black"/>
+<path d="M55.5 59H50.5V64H55.5V59Z" fill="black"/>
+<path d="M50.5 50.5H55.5V55.5H50.5V50.5Z" fill="black"/>
+<path d="M64 42H59V47H64V42Z" fill="black"/>
+<path d="M59 59H64V64H59V59Z" fill="black"/>
+<path d="M64 50.5H59V55.5H64V50.5Z" fill="black"/>
+</svg>

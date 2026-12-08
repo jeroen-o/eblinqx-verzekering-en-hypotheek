@@ -1,0 +1,6 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 31.5L31.5 31.5L31.5 10H26.5L26.5 26.5L10 26.5V31.5Z" fill="black"/>
+<path d="M70 31.5L48.5 31.5L48.5 10H53.5L53.5 26.5L70 26.5V31.5Z" fill="black"/>
+<path d="M31.5 48.5H10V53.5H26.5L26.5 70H31.5L31.5 48.5Z" fill="black"/>
+<path d="M70 48.5L48.5 48.5L48.5 70H53.5L53.5 53.5L70 53.5V48.5Z" fill="black"/>
+</svg>
