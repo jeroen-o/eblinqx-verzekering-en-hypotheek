@@ -27,7 +27,7 @@ Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
 - Claim "voldoe je automatisch aan de Wft-zorgplicht" afgezwakt naar "ondersteunt dit je bij de Wft-zorgplicht"
 
 ## Verdieping SEO/GEO en content
-- Organization-schema: adres, contactpunten (support, sales, finance, marketing) en vier vestigingen
+- Organization-schema: hoofdkantoor Amsterdam (ook in de footer), contactpunten (support, sales, finance, marketing) en vier vestigingen
 - Kennisbank: 19 feitelijke titels ("Wat is …? | Blinqx Kennisbank"), 16 FAQ-items herschreven tot echte vragen, lange FAQ-antwoorden in schema ingekort (max. ca. 65 woorden), 11 contextuele interne links en een gerelateerd-blok per artikel
 - Nieuwe pagina `oplossingen/eblinqx/vergelijken.html`: vijf eBlinqx-pakketten naast elkaar (op basis van de productpagina's), met ItemList- en FAQ-schema; gelinkt vanaf alle pakketpagina's
 - Contentfouten hersteld op eBlinqx Verzekering en Volmacht (verkeerde productnaam, typfout), releasenotes-typfouten
