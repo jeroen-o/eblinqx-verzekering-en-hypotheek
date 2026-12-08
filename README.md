@@ -8,3 +8,12 @@ https://jeroen-o.github.io/eblinqx-verzekering-en-hypotheek/
 - `huisstijl/`: Blinqx-huisstijliconen (SVG/PNG) en de presentatietemplate.
 
 Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
+
+## Verbeteringen t.o.v. de live site
+- Tracking-scripts en cookiebanner verwijderd (geen cookies vóór toestemming)
+- Zoomen toegestaan, skiplink, zichtbare focus, contrast verbeterd (WCAG 2.2 AA, axe: 0 fouten op steekproef)
+- Alt-teksten, toegankelijke namen voor icoon-links en selects
+- Dode links hersteld of verwijderd, spelling/taal gecorrigeerd, AFM-gevoelige claim afgezwakt
+- Eén H1 per pagina, unieke titels, meta-descriptions, geldige JSON-LD
+- Root-relatieve paden/fonts gerepareerd voor GitHub Pages
+- Afbeeldingen lossless geoptimaliseerd, video 50 MB → 4 MB

@@ -1,0 +1,11 @@
+/* Verbeteringen op de kopie: toegankelijkheid (WCAG 2.2 AA) */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:100000;background:#111;color:#fff!important;padding:12px 18px;font-weight:600;text-decoration:none}
+.skip-link:focus{left:16px;top:16px}
+#main-content:focus{outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[role=button]:focus-visible,[tabindex]:not([tabindex="-1"]):focus-visible{outline:3px solid #111!important;outline-offset:2px!important;box-shadow:0 0 0 6px #ffcd00!important}
+/* inactieve tabs "Toegespitst op gebruikers": contrast 1,48:1 -> 5,4:1 */
+.et_pb_tabs.et_pb_tabs .et_pb_tabs_controls li:not(.et_pb_tab_active) a{color:#5f6b7a!important}
+.wp-pagenavi.wp-pagenavi .nextpostslink,.wp-pagenavi.wp-pagenavi .previouspostslink{color:#5f6b7a!important}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* links in formulierteksten: contrast 2,54:1 -> 5,6:1 */
+.hs-richtext a,.hs-form a{color:#2c6a80!important}
