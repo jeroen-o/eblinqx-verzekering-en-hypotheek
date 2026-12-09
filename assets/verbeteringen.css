@@ -54,3 +54,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media (max-width:980px){.hs-form input[type=checkbox],.hs-form input[type=radio]{width:24px!important;height:24px!important}}
 .et_pb_image:has(.hq-label){position:relative;width:100%!important;max-width:100%!important;text-align:left!important}
 .hq-label{position:absolute;top:0;right:0;background:#111;color:#ffcd00!important;font-size:13px;font-weight:700;line-height:1;padding:6px 9px}
+/* Prijzenpagina */
+.pz-q{display:inline-block;min-width:1.6em;text-align:center;font-weight:800;background:#ffcd00;color:#111;padding:0 6px}
+.pz-legend{font-size:14px;color:#3d434a}
+.pz-scroll{overflow-x:auto;margin-bottom:8px}
+.pz-tab{border-collapse:collapse;width:100%;font-size:15px;border:0}
+.pz-tab caption{position:absolute;left:-9999px}
+.pz-tab th,.pz-tab td{text-align:left;vertical-align:top;padding:12px;border:0;border-bottom:1px solid #d5dbe3}
+.pz-tab thead th{background:#111;color:#fff;font-size:14px}
+.pz-tab tbody th{font-weight:700}
+.pz-tab tbody th a{color:#111;text-decoration:underline;text-underline-offset:3px}
+.pz-tab tbody th small{display:block;font-weight:400;font-size:13px;color:#3d434a}
+.pz-tab tbody tr:nth-child(even){background:#f4f7f9}
+.pz-tab td:nth-child(2){white-space:nowrap;font-weight:700}
+.pz-tab.num td{font-variant-numeric:tabular-nums}
+.pz-call{background:#ffcd00;padding:20px 24px;margin:20px 0 8px}
+.pz-call h3{margin:0 0 8px;font-size:20px}.pz-call ul{margin:0 0 10px;padding-left:20px}.pz-call a{color:#111;font-weight:700;text-decoration:underline}
+.pz-list{padding-left:20px}.pz-list li{margin-bottom:6px}
+.pz a{color:#111}
+@media(max-width:700px){.pz-tab thead{display:none}.pz-tab tr{display:block;padding:10px 0;border-bottom:2px solid #111}.pz-tab th,.pz-tab td{display:block;border:0;padding:4px 0}.pz-tab td::before{content:attr(data-l);display:block;font-size:13px;font-weight:700;color:#3d434a}.pz-tab td:nth-child(2){white-space:normal}.pz-tab tbody tr:nth-child(even){background:none}}

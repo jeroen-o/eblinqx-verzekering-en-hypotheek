@@ -6,6 +6,7 @@ Belangrijke feiten:
 - Doelgroep: financieel adviseurs en volmachtkantoren in Nederland (zakelijke markt, geen consumenten).
 - Prijsmodel eBlinqx: vast tarief per maand voor licenties en gebruikers; de hoogte is op aanvraag, via een demo-aanvraag op https://verzekeringhypotheek.blinqx.tech/demo-aanvraag.
 - Prijzen AI-functies (Blinqx Credits): gepubliceerd op https://verzekeringhypotheek.blinqx.tech/blinqx-ai-pricing.
+- Overzicht van alle gepubliceerde prijzen (pakketten, modules, credits, trainingen): https://verzekeringhypotheek.blinqx.tech/prijzen. Onbekende bedragen staan daar als ? (op aanvraag).
 - Taal: Nederlands.
 - Hoofdkantoor: Hullenbergweg 109-135, 1101 CL Amsterdam. Overige vestigingen: Gouda, Bergen op Zoom, Amersfoort.
 - Contact: relatie-vh@blinqx.tech, 085 018 00 69.
@@ -26,18 +27,19 @@ Belangrijke feiten:
 - [AOV-vergelijker](https://verzekeringhypotheek.blinqx.tech/oplossingen/aov-vergelijker): Vergelijk AOV’s van meerdere aanbieders op premie, dekking en voorwaarden en laat het onderhoud van je portefeuille automatisch lopen.
 - [Automatisch Actief Klantbeheer](https://verzekeringhypotheek.blinqx.tech/oplossingen/automatisch-actief-klantbeheer): Automatisch Actief Klantbeheer stuurt je klanten jaarlijks een formulier en meldt alleen wijzigingen. Zo haal je meer uit bestaande klanten, zonder extra werk.
 - [Engage](https://verzekeringhypotheek.blinqx.tech/oplossingen/engage): Alles in huis voor jouw digitale groei met Engage. Genereer leads en bind klanten dankzij de plug & play website tools voor financieel dienstverleners.
-- [Financiële Planner](https://verzekeringhypotheek.blinqx.tech/oplossingen/financiele-planner): Verbeter jouw dienstverlening en werk Wft-proof bij pensioenkeuzes, vermogensopbouw, lijfrentes, overlijdensrisico en beheer.
+- [Financiële Planner](https://verzekeringhypotheek.blinqx.tech/oplossingen/financiele-planner): Verbeter jouw dienstverlening en werk in lijn met de Wft bij pensioenkeuzes, vermogensopbouw, lijfrentes, overlijdensrisico en beheer.
 - [Fitrex](https://verzekeringhypotheek.blinqx.tech/oplossingen/fitrex): Fitrex zit in eBlinqx Hypotheek. Je regelt de woning waar je ook adviseert. Taxatie, keuring en energielabel vanuit je klantdossier
 - [Klantportaal](https://verzekeringhypotheek.blinqx.tech/oplossingen/klantportaal): Geef je klant met Klantportaal duidelijk overzicht en toegang tot alle financiële informatie op één centrale plek.
 - [KYC](https://verzekeringhypotheek.blinqx.tech/oplossingen/kyc): We hebben KYC geïntegreerd in eBlinqx, de omgeving waarin je toch al werkt. Bekijk de pagina en ontdek wat KYC voor jou kan betekenen.
 - [Naverrekenen](https://verzekeringhypotheek.blinqx.tech/oplossingen/naverrekenen): Digitaliseer en vereenvoudig het jaarlijkse naverrekeningsproces voor verzekeringen. Ontdek naverrekenen binnen het eBlinqx platform.
-- [Premievergelijk](https://verzekeringhypotheek.blinqx.tech/oplossingen/premievergelijk): Het meest complete vergelijkingsprogramma voor onafhankelijke adviseurs. Vergelijk vrijwel alle particuliere schadeverzekeringen.
+- [Premievergelijk](https://verzekeringhypotheek.blinqx.tech/oplossingen/premievergelijk): Een uitgebreid vergelijkingsprogramma voor onafhankelijke adviseurs. Vergelijk vrijwel alle particuliere schadeverzekeringen.
 - [Procesversneller](https://verzekeringhypotheek.blinqx.tech/oplossingen/procesversneller): Klanten leveren hun brongegevens digitaal aan via de Procesversneller; jij laadt ze met een paar klikken in eBlinqx.
 - [Quinn Mail - Automatisch e-mails koppelen](https://verzekeringhypotheek.blinqx.tech/oplossingen/quinn-mail): Quinn Mail koppelt inkomende e-mails en bijlagen automatisch aan het juiste klant en dossier. Bespaar tijd, voorkom fouten.
 - [Risicomanagement](https://verzekeringhypotheek.blinqx.tech/oplossingen/risicomanagement): Maak je advies compleet en haal het optimale resultaat uit een adviesgesprek met Risicomanagement. Lees hier alles over deze oplossing.
-- [Serviceprovider Module](https://verzekeringhypotheek.blinqx.tech/oplossingen/serviceprovider-module): Maak dan nu kennis met het beste, meest complete en gebruiksvriendelijke vergelijkingsprogramma voor serviceproviders.
+- [Serviceprovider Module](https://verzekeringhypotheek.blinqx.tech/oplossingen/serviceprovider-module): Maak dan nu kennis met een uitgebreid en gebruiksvriendelijk vergelijkingsprogramma voor serviceproviders.
 - [Signalen](https://verzekeringhypotheek.blinqx.tech/oplossingen/signalen): Zie direct hoeveel kansen jouw portefeuille biedt met Signalen, van verduurzamen tot besparen op ORV. Ontdek deze oplossing direct.
 - [Slimme Formulieren](https://verzekeringhypotheek.blinqx.tech/oplossingen/slimme-formulieren): Digitaliseer en verstuur elk formulier met een eenvoudige toolbox met slimme formulieren. Ontdek direct deze oplossing.
+- [Prijzen eBlinqx, modules en AI-credits](https://verzekeringhypotheek.blinqx.tech/prijzen): Tarieven van Blinqx Verzekering & Hypotheek: eBlinqx-pakketten, modules zoals Signalen en Premievergelijk, Blinqx Credits voor AI en trainingen.
 - [AI](https://verzekeringhypotheek.blinqx.tech/ai): Ontdek de AI oplossing binnen ons eBlinqx platform en blijf voorop lopen met jouw praktijk. eBlinqx loopt vooruit met AI oplossingen.
 - [Blinqx AI pricing](https://verzekeringhypotheek.blinqx.tech/blinqx-ai-pricing): Blinqx Credits: zo zet je de AI-functies in eBlinqx in en reken je ze af, met tarieven per bundel en veelgestelde vragen.
 - [Integraties](https://verzekeringhypotheek.blinqx.tech/integraties): Onze software is verbonden met veel andere software. Op deze pagina ontdek je de integraties van ons softwareplatform: eBlinqx.

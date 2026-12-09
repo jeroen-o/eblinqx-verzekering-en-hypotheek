@@ -34,3 +34,8 @@ Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
 - Compliance: "Voldoe zonder gedoe aan wettelijke eisen" afgezwakt
 - WCAG 2.5.8: klikdoelen op mobiel minimaal 24×24 px
 - `sitemap.xml` (309 URL's, inclusief AI-tarievenpagina en vergelijkingspagina) en `llms.txt` met prijsmodel, adres en contact
+
+## Prijzenpagina en restpunten (december 2026)
+- `prijzen.html`: alle gepubliceerde tarieven (pakketten, overstapaanbod, modules, Blinqx Credits, Academy). Onbekende bedragen staan als **?** (op aanvraag). Schema: WebPage, BreadcrumbList, OfferCatalog (alleen bekende prijzen), FAQPage. Menu-item "Prijzen" op alle pagina's.
+- Superlatieven en "Wft-proof"-garanties afgezwakt; 20 lange titels ingekort; 5 dubbele meta-descriptions uniek gemaakt; foutieve add-on-kaartteksten hersteld.
+- Verwijzing naar ontbrekend `lg.eot` uit de CSS gehaald.
