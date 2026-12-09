@@ -55,7 +55,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .et_pb_image:has(.hq-label){position:relative;width:100%!important;max-width:100%!important;text-align:left!important}
 .hq-label{position:absolute;top:0;right:0;background:#111;color:#ffcd00!important;font-size:13px;font-weight:700;line-height:1;padding:6px 9px}
 /* Prijzenpagina */
-.pz-q{display:inline-block;min-width:1.6em;text-align:center;font-weight:800;background:#ffcd00;color:#111;padding:0 6px}
+.pz-q{display:inline-block;font-size:13px;font-weight:600;background:#fff6cc;color:#111;padding:1px 7px;white-space:nowrap}
 .pz-legend{font-size:14px;color:#3d434a}
 .pz-scroll{overflow-x:auto;margin-bottom:8px}
 .pz-tab{border-collapse:collapse;width:100%;font-size:15px;border:0}
