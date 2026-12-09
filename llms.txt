@@ -6,7 +6,7 @@ Belangrijke feiten:
 - Doelgroep: financieel adviseurs en volmachtkantoren in Nederland (zakelijke markt, geen consumenten).
 - Prijsmodel eBlinqx: vast tarief per maand voor licenties en gebruikers; de hoogte is op aanvraag, via een demo-aanvraag op https://verzekeringhypotheek.blinqx.tech/demo-aanvraag.
 - Prijzen AI-functies (Blinqx Credits): gepubliceerd op https://verzekeringhypotheek.blinqx.tech/blinqx-ai-pricing.
-- Overzicht van alle gepubliceerde prijzen (pakketten, modules, credits, trainingen): https://verzekeringhypotheek.blinqx.tech/prijzen. Niet-openbare bedragen staan daar als "op aanvraag".
+- Overzicht van alle gepubliceerde prijzen (pakketten, modules, credits, trainingen; alle bedragen exclusief btw): https://verzekeringhypotheek.blinqx.tech/prijzen. Niet-openbare bedragen staan daar als "op aanvraag".
 - Taal: Nederlands.
 - Hoofdkantoor: Hullenbergweg 109-135, 1101 CL Amsterdam. Overige vestigingen: Gouda, Bergen op Zoom, Amersfoort.
 - Contact: relatie-vh@blinqx.tech, 085 018 00 69.

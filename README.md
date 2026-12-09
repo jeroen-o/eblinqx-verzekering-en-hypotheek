@@ -36,6 +36,6 @@ Formulieren (HubSpot), cookiebanner en analytics laden nog van externe diensten.
 - `sitemap.xml` (309 URL's, inclusief AI-tarievenpagina en vergelijkingspagina) en `llms.txt` met prijsmodel, adres en contact
 
 ## Prijzenpagina en restpunten (december 2026)
-- `prijzen.html`: alle gepubliceerde tarieven (pakketten, overstapaanbod, modules, Blinqx Credits, Academy). Niet-openbare bedragen staan als "Op aanvraag". Schema: WebPage, BreadcrumbList, OfferCatalog (alleen bekende prijzen), FAQPage. Menu-item "Prijzen" op alle pagina's.
+- `prijzen.html`: alle gepubliceerde tarieven (pakketten, overstapaanbod, modules, Blinqx Credits, Academy). Alle bedragen exclusief btw; niet-openbare bedragen staan als "Op aanvraag". Schema: WebPage, BreadcrumbList, OfferCatalog (alleen bekende prijzen), FAQPage. Menu-item "Prijzen" op alle pagina's.
 - Superlatieven en "Wft-proof"-garanties afgezwakt; 20 lange titels ingekort; 5 dubbele meta-descriptions uniek gemaakt; foutieve add-on-kaartteksten hersteld.
 - Verwijzing naar ontbrekend `lg.eot` uit de CSS gehaald.
